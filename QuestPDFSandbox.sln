@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuestPDFSandbox", "QuestPDFSandbox\QuestPDFSandbox.csproj", "{8F7FCB04-DFF8-4811-AE46-B5464875C652}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F7FCB04-DFF8-4811-AE46-B5464875C652}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F7FCB04-DFF8-4811-AE46-B5464875C652}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F7FCB04-DFF8-4811-AE46-B5464875C652}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F7FCB04-DFF8-4811-AE46-B5464875C652}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D460DA79-30E3-4D7D-994E-C9370383ED82}
+	EndGlobalSection
+EndGlobal
